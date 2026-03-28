@@ -1,0 +1,11 @@
+{
+  "name": "shell",
+  "version": "1.0.0",
+  "api": 1,
+  "description": "Shell/Bash syntax highlighting and validation",
+  "extensions": [".sh", ".bash", ".zsh"],
+  "entry": "index.js",
+  "author": "jano-editor",
+  "homepage": "https://janoeditor.dev",
+  "license": "MIT"
+}
