@@ -1,6 +1,6 @@
 {
   "name": "jano-plugin-shell",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Shell/Bash syntax highlighting and validation plugin for jano editor",
   "type": "module",
   "main": "dist/index.js",
@@ -9,7 +9,7 @@
     "install-plugin": "pnpm build && node -e \"const fs=require('fs'),p=require('path'),d=p.join(require('os').homedir(),'.local','share','jano','plugins','shell');fs.mkdirSync(d,{recursive:true});fs.cpSync('dist/index.js',p.join(d,'index.js'));fs.cpSync('plugin.json',p.join(d,'plugin.json'));console.log('Installed to',d)\""
   },
   "devDependencies": {
-    "@jano-editor/plugin-types": "^1.0.0-alpha.1",
+    "@jano-editor/plugin-types": "^1.0.0-alpha.4",
     "esbuild": "^0.24.0"
   },
   "license": "MIT",
